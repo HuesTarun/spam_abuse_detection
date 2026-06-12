@@ -1,0 +1,11 @@
+# Python bytecode caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local datasets (downloaded via download_data.py)
+data/
+
+# OS specific files
+.DS_Store
+Thumbs.db
